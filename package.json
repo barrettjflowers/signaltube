@@ -1,0 +1,8 @@
+{
+  "name": "signaltube-chrome-extension",
+  "version": "0.1.0",
+  "description": "Chrome extension to filter YouTube videos for academic and quality content",
+  "scripts": {
+    "lint": "echo 'No linter configured'"
+  }
+}
